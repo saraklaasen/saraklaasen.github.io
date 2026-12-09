@@ -344,11 +344,25 @@ cv:
         date: 2021
         url: https://doi.org/10.1002/essoar.10509693.1
 
+
+
+
+
+
+
+
       - title: __CONFERENCE PROCEEDINGS__ (as presenting author)
         authors:
           - " "
         journal: ""
         date: ""
+
+      - title: A hybrid experiment to image the Taupō volcanic system with distributed acoustic sensing and seismic nodes
+        authors:
+        - __Sara Klaasen__
+        - Tianwei Sun, Oliver Lamb, John Townend, Meghan S. Miller
+        journal: Geoscience Society of New Zealand (GSNZ) annual meeting
+        date: 2026
 
       - title: Modelling months of deformation during the Sundhnúkur eruptions on the Reykjanes Peninsula, Iceland
         authors:
@@ -479,11 +493,29 @@ cv:
         journal: AGU Annual Meeting
         date: 2020
 
+
+
+
+
+
+
+
+
+
     Invited Talks:
-      # - title: "Session: Advances and Applications of Distributed Fiber-Optic Sensing for Explosion, Exploration, and Induced Seismicity Monitoring"
-      #   authors: AGU
-      #   date: 2026
-      #   journal: Invited speaker
+
+      - name: "Advances and Applications of Distributed Fiber-Optic Sensing for Explosion, Exploration, and Induced Seismicity Monitoring"
+        highlights:
+        - AGU
+        location: San Francisco, US
+        date: 2026
+        summary: Conference session
+      
+      - name: Seminar
+        highlights:
+        - Caltech
+        location: Pasadena, US
+        date: 2026
 
       - name: Keck observatory workshop
         highlights:
